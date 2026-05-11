@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cia da Beleza | Cabelo e Esmalteria</title>
+    <meta name="description" content="Cia da Beleza. Cabelo e Esmalteria.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link"><img src="recortelogo2.png" alt="Cia da Beleza" class="logo-img"></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <li><a href="#about" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="subtitle">Bem-vindo à Cia da Beleza</span>
+                    <h1 class="title">Seu Momento de <em>Brilhar</em></h1>
+                    <p class="description">Descubra uma experiência única de beleza e bem-estar em um ambiente luxuoso e
+                        acolhedor, pensado exclusivamente para você.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Nossos Serviços</a>
+                        <a href="#contact" class="btn btn-outline">Fale Conosco</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/hero.png" alt="Interior da Cia da Beleza">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Profissionais Especializados</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">O que fazemos</span>
+                    <h2>Nossos Serviços</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/hair.png" alt="Cabelos e Tratamentos">
+                        </div>
+                        <div class="service-content">
+                            <h3>Cabelos e Tratamentos</h3>
+                            <p>Cortes modernos, hidratação, reconstrução e nutrição para devolver a saúde e o brilho aos
+                                seus fios.</p>
+                            <a href="#" onclick="openBookingModal(event)" class="service-link">Agendar <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/color_hair.png" alt="Colorimetria e Mechas">
+                        </div>
+                        <div class="service-content">
+                            <h3>Colorimetria e Mechas</h3>
+                            <p>Técnicas avançadas de coloração, luzes, morena iluminada e correção de cor com produtos
+                                premium.</p>
+                            <a href="#" onclick="openBookingModal(event)" class="service-link">Agendar <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/nails.png" alt="Manicure e Pedicure">
+                        </div>
+                        <div class="service-content">
+                            <h3>Manicure e Pedicure</h3>
+                            <p>Cuidado completo para unhas, incluindo esmaltação tradicional, alongamentos e spa dos pés
+                                e mãos.</p>
+                            <a href="#" onclick="openBookingModal(event)" class="service-link">Agendar <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/brows.png" alt="Design de Sobrancelhas">
+                        </div>
+                        <div class="service-content">
+                            <h3>Design de Sobrancelhas</h3>
+                            <p>Mapeamento facial, design simples, aplicação de henna e micropigmentação para realçar o
+                                seu olhar.</p>
+                            <a href="#" onclick="openBookingModal(event)" class="service-link">Agendar <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img">
+                            <img src="assets/esthetic.png" alt="Serviços de Estética">
+                        </div>
+                        <div class="service-content">
+                            <h3>Serviços de Estética</h3>
+                            <p>Limpeza de pele, hidratação facial, massagens relaxantes e tratamentos estéticos faciais
+                                e corporais.</p>
+                            <a href="#" onclick="openBookingModal(event)" class="service-link">Agendar <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="assets/hero.png" alt="Ambiente do Salão">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="subtitle">Cabelo e Esmalteria</span>
+                    <h2>Beleza que Inspira Confiança</h2>
+                    <p>Fundada com a missão de transformar o conceito de cuidado pessoal, a Cia da Beleza oferece muito
+                        mais que serviços estéticos: oferecemos uma experiência de renovação.</p>
+                    <p>Nossa equipe de profissionais altamente capacitados utiliza apenas os melhores produtos do
+                        mercado, garantindo resultados excepcionais e o seu bem-estar em primeiro lugar.</p>
+
+                    <ul class="about-features">
+                        <li><i class="fas fa-check-circle"></i> Ambiente Climatizado e Confortável</li>
+                        <li><i class="fas fa-check-circle"></i> Produtos de Marcas Premium</li>
+                        <li><i class="fas fa-check-circle"></i> Atendimento Personalizado</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container cta-container">
+                <h2>Pronta para sua Transformação?</h2>
+                <p>Agende seu horário hoje mesmo e deixe nossa equipe cuidar de você.</p>
+                <a href="#" onclick="openBookingModal(event)" class="btn btn-primary">AGENDAR HORÁRIO <i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo-link"><img src="recortelogo2.png" alt="Cia da Beleza" class="logo-img"></a>
+                <p>Elevando sua beleza natural com sofisticação e cuidado.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="icon-box">
+                <div class="icon-box-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="icon-box-content">
+                    <h3>Endereço</h3>
+                    <p>Passagem Péricles Guedes 63<br>Bairro: Castanheira<br>CEP: 66.645-290<br><small>Atrás do Shopping
+                            Castanheira</small></p>
+                </div>
+            </div>
+
+            <div class="icon-box">
+                <div class="icon-box-icon"><i class="far fa-clock"></i></div>
+                <div class="icon-box-content">
+                    <h3>Horários</h3>
+                    <p>Seg a Sex: 08:00 - 18:00<br>Sábado: 08:00 - 18:00<br>Domingo: Fechado</p>
+                </div>
+            </div>
+
+            <div class="icon-box">
+                <div class="icon-box-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="icon-box-content">
+                    <h3>Contato</h3>
+                    <p>(91) 98475-7953<br>contato@ciadabeleza.com.br</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cia da Beleza. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeBookingModal()">&times;</span>
+            <h2>Agendar Horário</h2>
+            <form id="bookingForm" onsubmit="submitBooking(event)">
+                <div class="form-group">
+                    <label for="service">Serviço</label>
+                    <select id="service" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="Cabelos e Tratamentos">Cabelos e Tratamentos</option>
+                        <option value="Colorimetria e Mechas">Colorimetria e Mechas</option>
+                        <option value="Manicure e Pedicure">Manicure e Pedicure</option>
+                        <option value="Design de Sobrancelhas">Design de Sobrancelhas</option>
+                        <option value="Serviços de Estética">Serviços de Estética</option>
+                        <option value="Dúvidas / Informações">Dúvidas / Informações</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Dia</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time">Hora</label>
+                    <input type="time" id="time" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Seu Nome</label>
+                    <input type="text" id="name" required placeholder="Como podemos te chamar?">
+                </div>
+                <div class="form-group">
+                    <label for="message">Dúvidas ou Informações (Opcional)</label>
+                    <textarea id="message" rows="2" placeholder="Gostaria de saber mais sobre..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Confirmar via WhatsApp <i
+                        class="fab fa-whatsapp"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
